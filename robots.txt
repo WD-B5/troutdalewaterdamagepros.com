@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://troutdalewaterdamagepros.com/sitemap.xml

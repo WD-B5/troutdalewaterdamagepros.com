@@ -1,0 +1,3 @@
+(function(){var n=document.querySelector('nav.main'),b=document.getElementById('navtoggle');if(!n||!b)return;
+b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Close':'Menu';});
+window.addEventListener('resize',function(){if(window.innerWidth>900){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='Menu';}});})();
